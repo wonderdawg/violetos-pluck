@@ -1,0 +1,8 @@
+/pluck
+/*.elf
+/lesson_test
+/checks
+/soundtest
+/*.raw
+/*.wav
+.DS_Store
